@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<titl> pascal vente</titl>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1> Pascal vente</h1>
+  <p>Ajoute et vois les prouduits de tout le monde</p>
+</header>
+
+<div class="container">
+  <!-- FORMULAIRE AJOUT -->
+  <div class="form-ajout">
+    <h2>Ajouter un produit</h2>
+    <input type="text" id="nom" placeholder="Nom du produit ex: iPhone 11">
+    <textarea id="desc" placeholder="Brève description..."></textarea>
+    <input type="number" id="prix" placeholder="Prix en FCFA">
+    <input type="file" id="image" accept="image/*">
+    <button id="btn-ajouter">Publier l’annonce</button>
+  </div>
+
+  <!-- ACCUEIL = LISTE DES PRODUITS -->
+  <h2>Dernières annonces</h2>
+  <div id="liste-produits" class="grille">
+    Chargement...
+  </div>
+</div>
+
+<script  src="script.js">
+</script>
+</body>
+</html>
